@@ -4,8 +4,7 @@
 
 ### Learning Programming & Software Engineering • Informatics Student
 
-Currently on my coding journey, learning fundamentals since starting my B.Sc. in Informatics at Telkom University, taking it step-by-step and not yet calling myself a junior programmer.
-
+Currently on my coding journey, learning fundamentals since starting my B.Sc. in Informatics at Telkom University
 [![Profile Views](https://komarev.com/ghpvc/?username=ericstwn&style=flat-square&color=blue)](https://github.com/ericstwn)
 
 </div>
