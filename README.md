@@ -4,7 +4,7 @@
 
 ### Learning Programming & Software Engineering • Informatics Student (Semester 3)
 
-> Currently on my coding journey, learning fundamentals since starting my B.Sc. in Informatics at Telkom University, taking it step-by-step and not yet calling myself a junior programmer.
+Currently on my coding journey, learning fundamentals since starting my B.Sc. in Informatics at Telkom University, taking it step-by-step and not yet calling myself a junior programmer.
 
 [![Profile Views](https://komarev.com/ghpvc/?username=ericstwn&style=flat-square&color=blue)](https://github.com/ericstwn)
 
@@ -56,9 +56,9 @@
 
 ## 🌐 Connect with me:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-setiawan-454b81382?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ericstwnn?cnvx=YXprZzZ3eDIyc3Zm)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PHWdQzj6)
 
 ---
 
