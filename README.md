@@ -38,7 +38,7 @@ Currently on my coding journey, learning fundamentals since starting my B.Sc. in
       <img src="https://github.com/ericstwn/ericstwn/blob/main/telkom-school.png" width="56" alt="Telkom Schools SMK Telkom Purwokerto Logo" />
     </td>
     <td valign="middle">
-      <strong>SMK Telkom Purwokerto</strong> — Computer &amp; Network Engineering / TKJ<br />
+      <strong>SMK Telkom Purwokerto</strong> — Computer &amp; Network Engineering / TKJ <em>(2025 - Present, Semester 3)</em><br />
       <sub>Teknik Komputer dan Jaringan</sub>
     </td>
   </tr>
