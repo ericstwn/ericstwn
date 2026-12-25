@@ -29,7 +29,7 @@ Currently on my coding journey, learning fundamentals since starting my B.Sc. in
       <img src="https://github.com/ericstwn/ericstwn/blob/main/telkom-university.png" width="56" alt="Telkom University Logo" />
     </td>
     <td valign="middle">
-      <strong>Telkom University</strong> — B.Sc. in Informatics <em>(2025 - Present, Semester 3)</em><br />
+      <strong>Telkom University</strong> — B.Sc. in Informatics <em>(2025 - Present)</em><br />
       <sub>S1 Teknik Informatika • Faculty of Informatics</sub>
     </td>
   </tr>
