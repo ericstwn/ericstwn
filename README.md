@@ -15,9 +15,9 @@
 ## 👨‍💻 About Me
 
 - 🌱 **Currently learning:** Fundamentals of Programming, Data Structures, Algorithms & Databases
-- 🎯 **Goal:** Strengthen core computer science concepts and build practical software projects
-- 📫 **My E-mail:** [ericsetiawan1643@gmail.com](mailto:ericsetiawan1643@gmail.com)
-- ⚡ **Fun fact:** I like **Mie Ayam**, and have a specific taste in music for every mood
+- 🎯 **Goal:** Improve Programming Skill and build projects
+- 📩 **My E-mail:** [ericsetiawan1643@gmail.com](mailto:ericsetiawan1643@gmail.com)
+- 🙋🏻‍♂️ **Fun fact:** I like **Mie Ayam**, and have a specific taste in music for every mood
 
 ---
 
