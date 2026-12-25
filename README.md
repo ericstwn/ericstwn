@@ -26,7 +26,7 @@
 <table>
   <tr>
     <td width="72" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/ericstwn/ericstwn/main/assets/telkom-university.png" width="56" alt="Telkom University Logo" />
+      <img src="https://github.com/ericstwn/ericstwn/blob/main/telkom-university.png" width="56" alt="Telkom University Logo" />
     </td>
     <td valign="middle">
       <strong>Telkom University</strong> — B.Sc. in Informatics <em>(2024 - Present, Semester 3)</em><br />
