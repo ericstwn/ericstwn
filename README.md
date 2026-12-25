@@ -1,20 +1,71 @@
-<h1 align="center">Hi, I'm Eric</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ericstwn&label=Profile%20views&color=0e75b6&style=flat" alt="ericstwn" /> </p>
+# Hi, I'm Eric 👋
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ericstwn" alt="ericstwn" /></a> </p>
+### Learning Programming & Software Engineering • Informatics Student (Semester 3)
 
-- 📫 My E-mail **ericsetiawan1643@gmail.com**
+> Currently on my coding journey, learning fundamentals since starting my B.Sc. in Informatics at Telkom University, taking it step-by-step and not yet calling myself a junior programmer.
 
-- ⚡ Fun fact **I like Mie Ayam, Have a specific taste in music for every mood,**
+[![Profile Views](https://komarev.com/ghpvc/?username=ericstwn&style=flat-square&color=blue)](https://github.com/ericstwn)
 
-<h3 align="left">Connect with me:</h3>
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🌱 **Currently learning:** Fundamentals of Programming, Data Structures, Algorithms & Databases
+- 🎯 **Goal:** Strengthen core computer science concepts and build practical software projects
+- 📫 **My E-mail:** [ericsetiawan1643@gmail.com](mailto:ericsetiawan1643@gmail.com)
+- ⚡ **Fun fact:** I like **Mie Ayam**, and have a specific taste in music for every mood
+
+---
+
+## 🎓 Education
+
+<table>
+  <tr>
+    <td width="72" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/ericstwn/ericstwn/main/assets/telkom-university.png" width="56" alt="Telkom University Logo" />
+    </td>
+    <td valign="middle">
+      <strong>Telkom University</strong> — B.Sc. in Informatics <em>(2024 - Present, Semester 3)</em><br />
+      <sub>S1 Teknik Informatika • Faculty of Informatics</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="72" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/ericstwn/ericstwn/main/assets/telkom-schools.png" width="56" alt="Telkom Schools SMK Telkom Purwokerto Logo" />
+    </td>
+    <td valign="middle">
+      <strong>SMK Telkom Purwokerto</strong> — Computer &amp; Network Engineering / TKJ<br />
+      <sub>Teknik Komputer dan Jaringan</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 💼 Experience
+
+- 🔌 **Support Teknisi Jaringan (Internship)** at **PT. Telkom Akses**
+  - *Field Network Support Technician • Field Operations & Network Troubleshooting*
+  - Assisted with on-site telecommunications, network installations, and physical fiber/network connectivity checks.
+
+---
+
+## 🌐 Connect with me:
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/)
+
+---
+
+## 🛠️ Languages and Tools
+
 <p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/eric-setiawan-454b81382?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/eric-setiawan-454b81382?utm_source=share_via&utm_content=profile&utm_medium=member_android" height="30" width="40" /></a>
-<a href="https://instagram.com/ericstwnn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ericstwnn" height="30" width="40" /></a>
-<a href="https://discord.gg/https://discord.gg/PHWdQzj6" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.gg/PHWdQzj6" height="30" width="40" /></a>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,go,python,js,html,css,mysql,linux,git,github,vscode&perline=6" alt="Languages and Tools" />
+  </a>
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
