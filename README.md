@@ -16,6 +16,7 @@ Currently on my coding journey, learning fundamentals since starting my B.Sc. in
 
 - 🌱 **Currently learning:** Fundamentals of Programming, Data Structures, Algorithms & Databases
 - 🎯 **Goal:** Improve Programming Skill and build projects
+- 👨‍💻 **All my projects are available at:**
 - 📩 **My E-mail:** [ericsetiawan1643@gmail.com](mailto:ericsetiawan1643@gmail.com)
 - 🙋🏻‍♂️ **Fun fact:** I like **Mie Ayam**, and have a specific taste in music for every mood
 
