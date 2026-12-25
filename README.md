@@ -35,7 +35,7 @@
   </tr>
   <tr>
     <td width="72" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/ericstwn/ericstwn/main/assets/telkom-schools.png" width="56" alt="Telkom Schools SMK Telkom Purwokerto Logo" />
+      <img src="https://github.com/ericstwn/ericstwn/blob/main/telkom-school.png" width="56" alt="Telkom Schools SMK Telkom Purwokerto Logo" />
     </td>
     <td valign="middle">
       <strong>SMK Telkom Purwokerto</strong> — Computer &amp; Network Engineering / TKJ<br />
